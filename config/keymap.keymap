@@ -51,15 +51,19 @@
 #define JP_QMARK LS(JP_SLASH) // ?
 #define JP_UNDER LS(JP_BSLH)  // _
 
-&mt {
-    tapping-term-ms = <150>;
-    flavor = "tap-preferred";
-};
+/ {
+    combos {
+        compatible = "zmk,combos";
 
-&lt {
-    flavor = "hold-preferred";
-    hold-while-undecided;
-};
+        tab {
+            bindings = <&kp TAB>;
+            key-positions = <14 13>;
+        };
+        esc {
+            bindings = <&kp ESCAPE>;
+            key-positions = <14 15>;
+        };
+    };
 
     keymap {
         compatible = "zmk,keymap";
