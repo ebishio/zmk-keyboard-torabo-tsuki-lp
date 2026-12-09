@@ -66,10 +66,46 @@
             key-positions = <14 13>;
             layers = <0>;
         };
+
         esc {
             bindings = <&kp ESC>;
             key-positions = <14 15>;
             layers = <0>;
+        };
+
+        minus {
+            bindings = <&kp MINUS>;
+            key-positions = <20 21>;
+        };
+
+        tilde {
+            bindings = <&kp PLUS>;
+            key-positions = <21 22>;
+        };
+
+        lclk {
+            bindings = <&mkp LCLK>;
+            key-positions = <33 34>;
+        };
+
+        rclk {
+            bindings = <&mkp RCLK>;
+            key-positions = <34 35>;
+        };
+
+        mclk {
+            bindings = <&mkp MCLK>;
+            key-positions = <33 35>;
+        };
+
+        ins {
+            bindings = <&kp INS>;
+            key-positions = <47 48>;
+        };
+
+        zkhk {
+            bindings = <&kp PLUS>;
+            key-positions = <49 48>;
         };
     };
 
