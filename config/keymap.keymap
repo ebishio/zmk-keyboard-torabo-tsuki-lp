@@ -102,17 +102,6 @@
             key-positions = <33 35>;
             layers = <0>;
         };
-
-        ins {
-            bindings = <&kp INS>;
-            key-positions = <47 48>;
-        };
-
-        zkhk {
-            bindings = <&kp JP_ZKHK>;
-            key-positions = <49 48>;
-            layers = <0>;
-        };
     };
 
     keymap {
@@ -120,11 +109,11 @@
 
         layer_0 {
             bindings = <
-&trans  &trans     &trans        &trans        &trans         &trans                                  &trans         &trans  &trans     &trans   &trans           &trans
-&trans  &kp Q      &kp W         &kp E         &kp R          &kp T                                   &kp Y          &kp U   &kp I      &kp O    &kp P            &trans
-&trans  &kp A      &kp S         &kp D         &kp F          &kp G        &trans         &trans      &kp H          &kp J   &kp K      &kp L    &kp ENTER        &trans
-&trans  &kp Z      &kp X         &kp C         &kp V          &kp B        &trans         &trans      &kp N          &kp M   &kp COMMA  &kp DOT  &kp LEFT_SHIFT   &trans
-&trans  &kp LCTRL  &kp LEFT_WIN  &kp LEFT_ALT  &lt 3 JP_MHEN  &lt 2 SPACE  &lt 1 JP_HENK  &kp DELETE  &kp BACKSPACE  &trans  &trans     &trans   &kp LS(JP_EISU)  &trans
+&trans  &trans     &trans        &trans        &trans         &trans                                  &trans         &trans  &trans     &trans    &trans           &trans
+&trans  &kp Q      &kp W         &kp E         &kp R          &kp T                                   &kp Y          &kp U   &kp I      &kp O     &kp P            &trans
+&trans  &kp A      &kp S         &kp D         &kp F          &kp G        &trans         &trans      &kp H          &kp J   &kp K      &kp L     &kp ENTER        &trans
+&trans  &kp Z      &kp X         &kp C         &kp V          &kp B        &kp JP_ZKHK    &trans      &kp N          &kp M   &kp COMMA  &kp DOT   &kp LEFT_SHIFT   &trans
+&trans  &kp LCTRL  &kp LEFT_WIN  &kp LEFT_ALT  &lt 3 JP_MHEN  &lt 2 SPACE  &lt 1 JP_HENK  &kp DELETE  &kp BACKSPACE  &trans  &trans     &&kp INS  &kp LS(JP_EISU)  &trans
             >;
         };
 
